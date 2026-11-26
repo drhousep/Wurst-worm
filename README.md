@@ -24,3 +24,8 @@ To remediate, try and stop the script from running. Once you stopped the script,
 I believe you can use WinRE aswell to remove the mad.bat script.
 
 To remove the messages it sent, you edit them out using a program like notepad.
+
+## Miscellaneous
+* [Anyrun URL](https://app.any.run/tasks/ba2a567f-0461-4c49-acb9-14ed121fbd89)
+* [Triage URL](https://tria.ge/261126-rsa3zazw5j/behavioral1)
+* [VirusTotal](https://www.virustotal.com/gui/file/4b73176ca4b3193a60cdcb128e1a96789992ef6df36ea97f68dea85e91920060)
