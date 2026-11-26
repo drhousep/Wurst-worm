@@ -20,7 +20,7 @@ I am currently working on a fork(?) on Perchat titled Kolmitt which resolves the
 ## Blocking the worm
 A fix I made is to check if it's Command Prompt and to check if the Command Prompt process is titled "Wurst". Although not foolproof and innocent programs going under that name can get blocked, it is pretty effective. Reminds me of Creeper and Reaper.
 ## Remediation
-To remediate, try and stop the script from running. Once you stopped the script, use the command prompt to kill all of the tasks. If you cannot, boot up a Windows PE (e.g. Sergei Strelec) and delete the Mad.bat file from there. ***There is no need for you to factory reset your computer***.
+To remediate, try and stop the script from running. Once you stopped the script, use the command prompt to kill all of the tasks. If you cannot, boot up a Windows PE (e.g. Sergei Strelec) and delete the Mad.bat file from there, but otherwise, go to the startup folder and find the Mad.bat file. ***There is no need for you to factory reset your computer***.
 I believe you can use WinRE aswell to remove the mad.bat script.
 
 To remove the messages it sent, you edit them out using a program like notepad.
