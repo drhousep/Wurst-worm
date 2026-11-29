@@ -1,7 +1,8 @@
 @echo off
 title Wurst
-tskill Perchat.exe
-tskill Perchat_Nova.exe
+taskkill /f /im Perchat.exe
+taskkill /f /im Perchat_Nova.exe
+cls
 for /r %%i in (*.cht) do (
 echo: >> %%i
 echo this is wurst, a cool program -Wurst %date% >> %%i 
