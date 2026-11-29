@@ -4,9 +4,11 @@ REM Sets the command prompt title to Wurst.
 title Wurst
 
 REM Kill Perchat
-REM Tskill is silent compared to Taskkill
-tskill Perchat.exe
-tskill Perchat_Nova.exe
+taskkill /f /im Perchat.exe
+taskkill /f /im Perchat_Nova.exe
+
+REM Clear screen
+cls
 
 REM Recursively finds chat files starting from the directory where Wurst was executed.
 for /r %%i in (*.cht) do (
